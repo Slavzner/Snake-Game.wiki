@@ -12,9 +12,9 @@ A collision with any object except the Food (for example, the Board limits or th
 ### GUI
 At the first phase, the game can use the WinForms and GDI Graphics for user interface representation. **In the future, the GUI is going to be switched to another graphics platform.**
 
-The Snake segments are represented by green squares. **In the future, the Snake segment shape and color should be able to be changed dynamically.** 
+The Snake segments are represented by green squares. **In the future, the Snake segment shape and color should change dynamically.** 
 
-The Food is represented by a red square. **In the future, the Food shape and color should be able to be changed dynamically.** 
+The Food is represented by a red square. **In the future, the Food shape and color should change dynamically.** 
 
 The Board tile is represented by a white square. **In the future, there will be different tile types (e.g. walls) of different shapes and colors.** 
 ## Phase II
