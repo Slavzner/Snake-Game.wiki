@@ -15,5 +15,7 @@ At the first phase, the game can use the WinForms and GDI Graphics for user inte
 The Snake segments are represented by green squares. **In the future, the Snake segment shape and color should be able to be changed dynamically.** 
 
 The Food is represented by a red square. **In the future, the Food shape and color should be able to be changed dynamically.** 
+
+The Board tile is represented by a white tile. **In the future, there will be different tile types (e.g. walls) of different shapes and colors.** 
 ## Phase II
 To be continued...
